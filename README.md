@@ -16,7 +16,7 @@ Playwright once.
 
 ```sh
 npm install -g \
-  github:whatever-software/peek#v0.1.0
+  whatever-software/peek#v0.1.0
 npx playwright install webkit
 ```
 
@@ -38,16 +38,21 @@ Into `shots/` (default
 `./preview-shots`), each 393 points
 wide at 3× (1179 pixels):
 
-| File | What |
-|---|---|
-| `large-light.png` | picture on top, title, domain |
-| `large-dark.png` | the same, dark |
-| `small-light.png` | title and domain beside the icon |
-| `small-dark.png` | the same, dark |
+- `large-light.png`, `large-dark.png`:
+  the picture on top, then the title
+  and the domain.
+- `small-light.png`, `small-dark.png`:
+  the title and the domain beside the
+  icon.
 
 The large card is drawn when the page
 has an `og:image` at least 600 wide;
 otherwise both are the small card.
+
+The `peek` on npm is another program:
+in a project that has this one as a
+dependency, run `npx --no peek`, which
+never installs from npm.
 
 A local page works too
 (`http://localhost:8080/`): run your
