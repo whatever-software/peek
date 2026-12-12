@@ -18,7 +18,8 @@
 //
 // It prints what it found and what is off (a missing og:image, a relative
 // address, a picture not near 1.91:1 or under 600 wide, no icon). It exits 1
-// when the page cannot be read, 0 otherwise: a warning is for the reviewer.
+// when the page cannot be read, 2 on a bad command line, 0 otherwise: a
+// warning is for the reviewer.
 //
 // Nothing of the page is trusted: its words are escaped into the card, its
 // pictures go in only as data: URLs and only when they are images, and the
