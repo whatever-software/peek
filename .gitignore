@@ -1,0 +1,5 @@
+node_modules/
+preview-shots/
+.DS_Store
+.idea/
+.vscode/
